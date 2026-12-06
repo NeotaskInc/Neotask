@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "domain": "NEOTASK-STANDALONE-RELEASE-POLICY-V1",
+  "issuer": "https://neotask.ai",
+  "audience": "neotask-standalone-agent-bootstrap",
+  "minimumVersion": "2026.9.1",
+  "currentVersion": "2026.12.6",
+  "maxAgeMs": 2669077000,
+  "maxFutureSkewMs": 300000,
+  "generatedAt": "2026-12-06T06:31:19.000Z",
+  "signingKeyId": "neotask-cli-release-2026-09-29",
+  "signature": "Un7_mkTNsHig0wNAphVb53GYT6FQ7di5qZhRZd1b7IK2EEJPbOwU88pqjsn4xXVVFiudxumKzO84xYjtmUgHAA"
+}
