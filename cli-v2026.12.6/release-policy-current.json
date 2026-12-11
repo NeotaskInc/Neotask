@@ -5,9 +5,9 @@
   "audience": "neotask-standalone-agent-bootstrap",
   "minimumVersion": "2026.9.1",
   "currentVersion": "2026.12.6",
-  "maxAgeMs": 3015259000,
+  "maxAgeMs": 3101642000,
   "maxFutureSkewMs": 300000,
-  "generatedAt": "2026-12-10T06:41:01.000Z",
+  "generatedAt": "2026-12-11T06:40:44.000Z",
   "signingKeyId": "neotask-cli-release-2026-09-29",
-  "signature": "7pIQ85VjWwvaIPgLgxJNOPJmryPjVyQlsYtSSw11sG6Nc47W3gt74MHZ2X2clkyJln3txIJVV-Vuk91w6DDBBQ"
+  "signature": "v16owR4JbQ1pfKMwnM8Yj4mDX3uW0z9Frt8Pu4XGzrPNO7p9ngoDE1CxvxZ7OlWZD-MotpOFmvqsQSWOHZdzAA"
 }
